@@ -1,7 +1,7 @@
 # Advanced-SQL-Sales-Analysis-Project-01
 
 📌 Project Overview
-This project delivers an end-to-end relational database analytics solution engineered in SQL Server (T-SQL). Utilizing a dataset of 50k+ sales records, the project uncovers deep revenue trends, evaluates product performance baselines, and segments customer behavior.
+This project delivers an end-to-end relational database analytics solution engineered in SQL Server (T-SQL). The project uncovers deep revenue trends, evaluates product performance baselines, and segments customer behavior.
 
 The core focus is translating raw transactional logs into structured business intelligence using advanced analytical queries, window functions, and database views.
 
