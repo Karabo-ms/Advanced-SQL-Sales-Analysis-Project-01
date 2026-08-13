@@ -1,16 +1,16 @@
-# Advanced-SQL-Sales-Analysis-Project-01
+Advanced SQL Server Sales Analytics Project
 
 📌 Project Overview
 This project delivers an end-to-end relational database analytics solution engineered in SQL Server (T-SQL). The project uncovers deep revenue trends, evaluates product performance baselines, and segments customer behavior.
 
 The core focus is translating raw transactional logs into structured business intelligence using advanced analytical queries, window functions, and database views.
 
-🛠️ Technical Stack
+Technical Stack
 Database Engine: Microsoft SQL Server
 Language: T-SQL (Transact-SQL)
 Key Features Platform: Common Table Expressions (CTEs), Window Functions, Views, Aggregate Functions
 
-📊 Key Analytical Features & Modules
+Key Analytical Features & Modules
 1. Change Over Time Analysis
    - Evaluates sales performance trajectories across daily, weekly, and monthly intervals.
    - Identifies seasonal spikes and macro-level revenue trends.
